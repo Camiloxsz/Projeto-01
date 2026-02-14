@@ -5,8 +5,8 @@
 **Período:** 2025.2
 
 ## 👥 Equipe
-* **Luis Henrike Marinho da Costa** (Matrícula: 20241380040)
-* **Marcelino Marcelo do Nascimento Camilo** (Matrícula: 20241380018)
+* **Luis Henrike Marinho da Costa** (Matrícula: 1235678910)
+* **Marcelino Marcelo do Nascimento Camilo** (Matrícula: 1235678910)
 
 ---
 
